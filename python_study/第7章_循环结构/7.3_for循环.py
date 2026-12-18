@@ -409,3 +409,7 @@ print("4. 遍历字符串直接 for ch in text；需要下标才用 range(len(te
 print("5. 遍历列表同样直接 for x in list，累加/计数/找最值都是「遍历 + 判断」；")
 print("6. 常见坑：range 右边界不含、索引遍历多写 +1 越界、循环内改变量无效；")
 print("7. 次数已知优先 for + range，次数未知才用 while。")
+
+
+for _ in range(5):
+    print("坑 7：这一行在循环内")
